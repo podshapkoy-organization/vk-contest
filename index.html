@@ -119,6 +119,8 @@ body{overflow-x:hidden}
 .metrics-panel .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0}
 .metric strong{line-height:1.3}
 .test-note strong{display:block;color:#e7e7eb;margin-bottom:4px}
+.time-note{margin-top:12px;padding:12px 15px;border:1px solid #ffffff14;border-radius:15px;background:#ffffff06;color:#aeb0ba;font-size:13px;line-height:1.5}
+.time-note strong{display:block;margin-bottom:4px;color:#e7e7eb}
 @media(max-width:760px){.about{display:block;max-width:520px;margin:28px auto;padding:0 20px 32px}.about h1{font-size:34px}.about-grid{grid-template-columns:1fr}.metrics-panel{border-left:0;border-top:1px solid #8a79d6;padding:14px 0 0}.metrics-panel .metric-grid{grid-template-columns:1fr 1fr}}
 @media(min-width:761px) and (max-width:1050px){body{display:block}.layout{flex-direction:column;gap:24px;margin:0 auto}.about{width:100%;max-width:800px;flex:none}.about-grid{grid-template-columns:1fr}.metrics-panel{border-left:0;border-top:1px solid #8a79d6;padding:14px 0 0}}
 @media(max-width:420px){.metrics-panel .metric-grid{grid-template-columns:1fr}}
@@ -151,6 +153,7 @@ body{overflow-x:hidden}
     </section>
   </div>
   <div class="test-note"><strong>План A/B-теста</strong> Целевая группа — пользователи, которые применили одинаковый набор фильтров не менее 3 раз за последние 14 дней; порог уточняется по данным. Случайно распределяем пользователей в контрольную группу без предложения и тестовую с предложением. В аналитике отмечаем показы предложения, нажатия и сохранения режима, его запуск, старт прослушивания, ранние пропуски и выходы. Вместе с аналитиком заранее задаём минимально значимый эффект и размер выборки. Успех — статистически значимый рост основной метрики без существенного ухудшения защитных.</div>
+  <div class="time-note"><strong>Время на сборку прототипа</strong>Около трёх дней: в первый день — разработка идеи функции и макета; во второй — сборка прототипа; в третий — доработка макета, исправление деталей, уточнение идеи и публикация на сайте.</div>
 </aside></main>
 <audio id="waveAudio" preload="none" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
 <script>
